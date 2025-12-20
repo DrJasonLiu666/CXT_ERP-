@@ -1,6 +1,8 @@
- 注：本章资源已上传至github，详见：https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/download/systemaa/ERPProject.zip
+ 注：本章资源已上传至github，详见：
 
-https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/download/systema1r/Vendor.s_Data.zip
+ https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/tag/systemaa
+
+https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/tag/systema1r
 
  另有GitLab上保留的一份资源，详见：[Dr. Chen2012 / ErpMMSDevBack · GitLab](https://gitlab.com/JackChen-Strong/cxterpmmsdevback)
 
