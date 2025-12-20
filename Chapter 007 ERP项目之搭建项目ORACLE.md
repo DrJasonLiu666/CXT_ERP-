@@ -1,4 +1,4 @@
- 注：本章资源已上传至CSDN，详见https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/download/package/ERPDBData.zip
+ 注：本章资源已上传至CSDN，详见https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/tag/package
 #
 
 第一部分：oracle安装教程
