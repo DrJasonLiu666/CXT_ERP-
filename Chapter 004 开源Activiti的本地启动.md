@@ -1,7 +1,7 @@
 工程：ActivitiDemo
 
 
-注：本章资源已上传至github，详见(https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/download/cxt_erp/PrivateActiviti.zip)
+注：本章资源已上传至github，详见(https://github.com/DrJasonLiu666/CXT_ERP_Microservice_System/releases/tag/cxt_erp)
 
 Activiti官网地址：https://www.activiti.org/
 
